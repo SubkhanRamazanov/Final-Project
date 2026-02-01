@@ -1,0 +1,41 @@
+﻿@model AppUser
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+ <div class="container">
+<h1 class="text-dark m-2 ">My Profil</h1>
+
+                       
+                    
+                          <div class="row p-2 m-2   border-primary rounded" style="border:3px solid">
+                            <div class="col-lg-7 mt-4">
+                                <p class="about">Name: <span>@Model.FullName</span></p>
+                                <p class="about">Surname: <span>@Model.Surname</span></p>
+                                <p class="about">Father's name: <span>@Model.FatherName</span></p>
+                               
+                                <p class="about">Gmail: <span>@Model.Email</span></p>
+                                <p class="about">Nickname: <span>@Model.UserName</span></p>
+                                @if (@Model.IsStaus == true)
+                                {
+                                    <p class="about">Status: <span class="active">Active</span></p>
+                                }
+                                else{
+                                     <p class="about">Status: <span class="text-danger">Deactive</span></p>
+                                    
+                                    }
+
+                               
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="modal-img d-flex justify-content-center">
+                                    <img width=120 height=160 class="border rounded" src="~/assets/img/Students/@Model.ImageUrl" alt="">
+                                </div>
+
+                            </div>
+                        </div>
+                  
+                  
+                    </div>
+

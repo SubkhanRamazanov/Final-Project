@@ -1,0 +1,28 @@
+﻿
+@{
+    ViewData["Title"] = "AddSubjectToClass";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+<div class="container">
+
+
+
+    <h1 class="text-black text-center">Add subject to the class</h1>
+
+<h4 class="text-black py-3 ">Subjects:</h4>
+<form asp-area="Admin" asp-controller="Class" asp-action="AddSubjectToClass"  method="post" enctype="multipart/form-data">
+    <ul style="list-style-type:none">
+    @foreach (var subject in ViewBag.Subjects)
+   {
+       <li  class="text-black px-5" style="font-size:18px">  <input type="checkbox" name="SubjectIds" value="@subject.Id" > @subject.Name  </li>
+   }
+
+</ul>
+<div class="pt-5">
+<button class="btn btn-success mr-2" type="submit"> Save </button>
+<a class="btn btn-danger " asp-action="Index"> Cancel</a>
+</div>
+</form>
+
+
+</div>

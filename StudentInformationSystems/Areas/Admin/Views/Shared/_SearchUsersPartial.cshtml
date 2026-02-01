@@ -1,0 +1,17 @@
+﻿@model IEnumerable<UserSearchInfoVM>
+
+    @foreach (var user in Model)
+   {
+       <div class="col-3">
+       <div class="card my-3" >
+  <img src="~/assets/img/Students/@user.ImageUrl" class="card-img-top" style="height:10rem; " alt="...">
+  <div class="card-body">
+    <h5 class="card-title">@user.FullName</h5>
+    <p class="card-text"> @user.Role.FirstOrDefault()</p>
+               
+                    <a asp-action=GetUserInfo asp-route-userId=@user.Id class="btn btn-warning w-100">Info</a>
+                
+            </div>
+</div>
+</div>
+   }

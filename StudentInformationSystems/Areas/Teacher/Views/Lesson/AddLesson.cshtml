@@ -1,0 +1,85 @@
+﻿@model CreateLessonVM
+@{
+    ViewData["Title"] = "AddLesson";
+    Layout = "~/Areas/Teacher/Views/Shared/_TeacherLayout.cshtml";
+     int count = 1;
+}
+
+<h1>AddLesson</h1>
+
+
+
+<section class="mt-5 pt-5">
+    <div class="container mt-5 animate__animated animate__backInDown animate__delay-0.5s">
+        <h1> Calss >> Evaluation >> Added</h1> 
+        <div class="row">
+            <div class="col-12">
+                <form method="post" asp-action="AddLesson" class="pt-4">
+                    <div class="mb-3 p-2 select-summativ-div">
+                        
+                      <select autofocus="off" name="lessonType" id="qiymetlendirme" style="width:180px" required>
+                            <option value="" data-isdefault="true" hidden >Lesson Type</option>
+                            
+                                   @foreach (var type in @ViewBag.LessonTypes) { 
+                                    <option value="@type.Id">@type.Name</option>}
+                           
+                        </select>
+                        
+                    </div>     
+                     <input class="input-color" asp-for="Name" autocomplete="off" placeholder="Title...." required /> 
+                      <span asp-validation-for="Name" class="text-danger"> </span>
+                    <table class="table">
+                        <thead>
+                          <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">Name</th>
+                            <th scope="col" style="opacity:0" >Point</th>
+                            <th scope="col"  >Point</th>
+                           
+                          </tr>
+                        </thead>
+                        <tbody>
+                            @foreach(var user in ViewBag.Users)
+                            {
+                                 <tr>
+                            <th scope="row">@count</th>
+                            <td>@user.FullName @user.Surname</td>
+                              <td><input  value="@user.Id" type="hidden" asp-for=AppUserId /></td>
+                           
+                                 <td >
+                         <input class="input-color" type="number" required="required" max="100" min="0" autocomplete="off"  asp-for="Point" required />  
+                                <span asp-validation-for="Point" class="text-danger"> </span>
+                           </td>
+                            
+
+                                </tr>
+                                count += 1;
+                               
+                            }
+                          
+                          
+                        </tbody>
+                      </table>
+                           
+                      <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                      <a asp-action="GetClases" asp-controller="Home" class=" min-card">Back</a>
+                     <button type="submit" asp-action="AddLesson"  class="create-btn">Save</button>
+                </form>
+
+                
+            </div>
+            <div class="col-12 my-4">
+               
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+
+    <p class="text-center ">@@Code Acedmy Final Project</p>
+    
+    @section Scripts{
+    <partial name="_ValidationScriptsPartial" />}

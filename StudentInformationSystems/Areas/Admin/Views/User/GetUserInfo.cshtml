@@ -1,0 +1,99 @@
+﻿@model AppUser
+@{
+    ViewData["Title"] = "GetUserInfo";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+ <div class="container">
+<h3 class="text-dark m-2 ">@Model.FullName @Model.Surname Profil</h3>
+
+                       
+                    
+                          <div class="row p-2 m-2   border-primary rounded" style="border:3px solid">
+                            <div class="col-lg-7 mt-4">
+                                <p class="about">Name: <span>@Model.FullName</span></p>
+                                <p class="about">Surname: <span>@Model.Surname</span></p>
+                               
+                                <p class="about">Nickname: <span>@Model.UserName</span></p>
+                                @if (@Model.IsStaus == true)
+                                {
+                                    <p class="about">Status: <span class="text-success">Active</span></p>
+                                }
+                                else{
+                                     <p class="about">Status: <span class="text-danger">Deactive</span></p>
+                                    
+                                    }
+                                      <p class="about more d-none">Father's name: <span>@Model.FatherName</span></p>
+                            <b class="text-primary">  <p class="about more d-none">Roles: <span>@ViewBag.Roles</span></p></b>
+                                <p class="about more d-none">Gmail: <span>@Model.Email</span></p>
+            @if (@ViewBag.Roles == "Student")
+            {
+                
+           
+            <p class="about more d-none">Class:  @foreach (var i in Model.UserClasses)
+                                   {
+                                       <span>@i.Class.Name</span>
+                                   }</p>
+                                <p class="about more d-none">Subjects:
+                                    @foreach (var item in Model.UserClasses.FirstOrDefault().Class.SubjectClasses)
+                                   {
+                                       <span>@item.Subject.Name</span>
+                                   }
+                                    </p>
+                            }else if (@ViewBag.Roles == "Teacher")
+            {
+                
+           
+            <p class="about more d-none">Class:  @foreach (var i in Model.UserClasses)
+                                   {
+                                       <span>@i.Class.Name</span>
+                                   }</p>
+                                <p class="about more d-none">Subjects:
+                                   
+                                      @foreach (var b in Model.UserSubjects)
+                                   {
+                                       <span>@b.Subject.Name</span>
+                                   }</p>
+                            }else { }
+                               
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="modal-img d-flex justify-content-center">
+                                    <img width=120 height=160 class="border rounded" src="~/assets/img/Students/@Model.ImageUrl" alt="">
+                                </div>
+
+                            </div>
+                        </div>
+                        
+    @if (ViewBag.Roles == "Student")
+    { <a asp-action=GettAllStudents class="btn btn-danger w-25">Back</a>
+        <a href="" class="btn btn-outline-primary w-25 more-click"><b>More Info</b></a>
+
+    }else if(ViewBag.Roles == "Teacher")
+    {
+         <a asp-action=GetAllTeacher class="btn btn-danger w-25">Back</a>
+        <a href="" class="btn btn-outline-primary w-25 more-click"><b>More Info</b></a>
+    }
+    else
+    {
+        <a asp-action=GetAllAdmin class="btn btn-danger w-25">Back</a>
+    }
+
+                    </div>
+                  
+     @section Scripts{
+   
+
+<script>
+   
+   $(function(){
+       $(".more-click").click(function(e){
+           e.preventDefault();
+     $(".more").removeClass("d-none");
+     $(".more-click").addClass("d-none");
+       })
+   })
+
+</script>
+}

@@ -1,0 +1,43 @@
+﻿@model PdfVM
+@{
+    ViewData["Title"] = "Upload";
+    Layout = "~/Areas/Teacher/Views/Shared/_TeacherLayout.cshtml";
+}
+
+<h1>Upload</h1>
+
+  <section class="mt-5 pt-5">
+        <div class="container mt-5 animate__animated animate__backInDown animate__delay-0.5s">
+            <h1>Maths >> Didactic materials >> Create Lesson Title</h1>
+            <div class="row">
+                <div class="col-12 mt-5">
+                    <form  method="post" class="a" enctype="multipart/form-data">
+
+                        <div class="field-container">
+                            <input class="field-input" asp-for=Title id="inputid" placeholder="Enter text"
+                                required autocomplete="off">
+                                <span asp-validation-for="Title" class="text-danger"> </span>
+                            <label class="field-placeholder" for="inputName">Lesson title</label>
+                        </div>
+                         <div class="mt-4">
+                            <input class="file-upload" asp-for="PdfDoc" required accept="application/msword, application/vnd.ms-excel, application/vnd.ms-powerpoint,
+                            text/plain, application/pdf">
+                             <span asp-validation-for="PdfDoc" class="text-danger"> </span>
+
+                        </div>
+                       <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                        <button type="submit"   class="create-btn mt-5">Save</button>
+                        <a asp-action=Index class=" min-card">Cancel</a>
+                    </form>
+                </div>
+               
+                  
+               
+            </div>
+        </div>
+
+    </section>
+
+
+
+    <p class="text-center end-screen">@@Code Acedmy Final Project</p>

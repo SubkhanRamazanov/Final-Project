@@ -1,0 +1,677 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   background-color:rgb(224, 224, 224) ;
+}
+
+/* INDEX.html */
+.language>.languages{
+    color: rgb(197, 197, 197) ;
+}
+.language>.languages>a{
+    color: rgb(39, 39, 39);
+    text-decoration: none;
+    font-size: 20px;
+    transition: .5s;
+}
+.languages>a>img{
+    transition: .5s;
+    width: 15px;
+}
+.logo{
+    width: 70px;
+}
+.circile{
+    border-radius: 50% !important;
+    border: .5px solid  rgb(39, 39, 39);
+    background-color: rgb(139, 139, 204);
+    padding: 25px;
+}
+h1{
+    color:rgb(39, 39, 39) ;
+    font-size: 25px;
+    font-weight: 500;
+}
+.logo-link{
+    text-decoration: none;
+}
+.stu-info{
+    letter-spacing: 1.5px;
+    font-style: italic;
+    font-weight: 450;
+    color: rgb(43, 43, 43);
+    font-size: 20px;
+}
+.half-t{
+    border-right: 0.5px rgb(170, 170, 170) solid;
+    height: 400px;
+}
+.padding-w{
+    padding-top: 50px;
+}
+.input{
+    border:0.5px solid black;
+    margin-top: 20px;
+    background-color: white;
+}
+ 
+  .input>input{
+      border: none;
+      height: 100%;
+      padding: 10px;
+      width: 100%;
+     
+  }
+  .input>i{
+    border: 0.5px solid black;
+    height: 100%;
+    padding: 12.5px;
+    border-radius: 2px;
+    background-color: white;
+}
+.btn-login{
+    background-color:rgb(72, 72, 126) ;
+    color: white;
+    border-radius: 5px;
+    font-weight: 500;
+    width: 100%;
+    margin-top: 20px;
+    text-align: center;
+    transition: .5s;
+}
+.btn-login:hover{
+    background-color:rgb(139, 139, 204) ;
+    color: black;
+    transition: .5s;
+}
+.forgot{
+    text-decoration: none;
+    color:rgb(72, 72, 126);
+    transition: .5s;
+    margin-top: 15px;
+}
+.forgot:hover{
+    text-decoration: underline;
+    transition: .5s;
+    color:rgb(139, 139, 204);
+}
+.display-media{
+    display: none;
+}
+
+
+.nav-logo-circile{
+    border-radius: 50%;
+    border: 2px  solid  rgb(39, 39, 39);
+   padding: 15px;
+    background-color: rgb(139, 139, 204);
+    
+}
+/* END INDEX.html */
+
+
+/*START PERSONALCABINET.html */
+#Languages{
+transition: 1s;
+}
+
+.logo-circile{
+    border-radius: 50%;
+    border: solid 2px rgb(39,39,39);
+    background-color:rgb(139, 139, 204) ;
+}
+
+.logo-circile>img{
+    width: 60px;
+    padding: 7px;
+}
+.Navbar{
+    background-color:rgb(186, 186, 240) ;
+    transition: 1s;
+
+}
+#Logout{
+    transition: 1s;
+}
+#Logout>a{
+    color: rgb(72, 72, 126);
+    padding: 5px 10px ;
+    text-decoration: none;
+    margin-top: 10px 0px;
+    font-weight: 500;
+    border-radius: 5px;
+    border: 1.5px solid rgb(72, 72, 126);
+    transition: 0.5s;
+}
+#Logout>a:hover{
+    color: white;
+    background-color: rgb(72, 72, 126);
+    text-decoration: none;
+    transition: 0.5s;
+}
+.brand{
+    font-weight: 700;
+    font-style: italic;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+.brand:hover{
+    color: black;
+
+}
+#Cards{
+    margin-top: 80px;
+    padding-top: 60px;
+}
+.card-school{
+    width: 20rem;
+    height: 100%;
+    border: .5px solid rgb(39, 39, 39);
+    border-radius: 5px;
+    background-color: rgb(222, 224, 248);
+    text-decoration: none;
+   transition: .5s;
+    color: rgb(39,39,39);
+    
+}
+.max-screen-size{
+    width: 95%;
+}
+.card-school:hover{
+   background-color: white;
+   transition: .5s;
+    color: rgb(39,39,39);
+}
+.card-school:hover>.py-3>.go-link{
+   font-weight: 500;
+     color: rgb(139, 139, 204);
+     transition: .5s ;
+ }
+ .card-school:hover>.py-3>.go-link>span{
+    font-weight: 900;
+     padding-left: 10px;
+     color: rgb(139, 139, 204);
+     transition: .5s ;
+      
+  }
+.s-img{
+   height: 150px;
+   width: 150px;
+  
+    
+}
+.s-img>i{
+    font-size: 90px;
+    color: black;
+    transition: .5s;
+}
+.card-school:hover>.s-img>i{
+    transition: .5s;
+    color: rgb(197, 197, 197);
+}
+.s-img>img{
+    width: 100%;
+    height: 100%;
+    border: 1.5px solid rgb(39, 39, 39);
+    border-radius:50% !important;
+    }
+    .modal-img>img{
+        width: 10rem;
+        height: 10rem;
+    }
+.btn-modal{
+    width: 100%;
+    background-color: rgb(72, 72, 126);
+    color: white;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    transition: 0.5s;
+}
+.btn-modal:hover{
+    background-color: rgb(186, 186, 240);
+    color: black;
+    transition: 0.5s;
+
+}
+  .about{
+      font-size: 20px;
+      font-weight: 500;
+      letter-spacing: 1px;
+  }
+  .about>span{
+      font-size: 18px;
+      font-weight: 400;
+      letter-spacing: normal;
+  }
+  .about>.active{
+      color: green;
+  }
+/*END PERSONALCABINET.html */
+
+
+/*START LESSONS.html */
+  .sction-title{
+      display: inline-block;
+      border-radius: 5px;
+      border: 1px solid black;
+  }
+  .table-head{
+      background-color: transparent !important;
+  }
+  .table-head>tr>th{
+    border: 1px black solid;
+}
+.table-body>tr>th{
+    border: 1px rgb(255, 255, 255) solid;
+}
+.table-body>tr>td{
+    border: 1px rgb(255, 255, 255) solid;
+}
+.btn-dark{
+    transition: .5s;
+}
+.btn-dark:hover{
+    background-color: transparent ;
+    color: black;
+    transition: .5s;
+}
+.end-screen{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
+/* END LESSONS.html */
+
+/* START SUBJECTS.html */
+.subject-card{
+    width: 95%;
+    border:2px solid black;
+    border-radius: 5px;
+}
+.min-card{
+    text-decoration: none;
+    border: 3px solid black;
+padding: 10px 15px;
+border-radius: 5px;
+color: black;
+transition: 0.5s;
+}
+
+.min-card:hover{
+padding: 15px 20px;
+font-size: 20px;
+color: white;
+background-color: #212529;
+transition: 0.5s;
+}
+
+/* END SUBJECTS.html */
+
+
+/* Start Didactit.html */
+.pdf-dw>a>i{
+font-size: 30px;
+color: rgb(139, 139, 204);
+transition: .5s;
+}
+.pdf-dw>a:hover>i{
+    font-size: 35px;
+    color: rgb(0, 0, 0);
+    transition: .5s;
+    }
+/* END Didactit.html */
+
+
+/* Start Didactit.html */
+.qb{
+    color: red;
+}
+.ie{
+    color: green;
+}
+    /* END Didactit.html */
+
+    .create-btn{
+        text-decoration: none;
+    border: 3px solid green;
+padding: 10px 15px;
+border-radius: 5px;
+color: black;
+transition: 0.5s;
+    }
+    .create-btn:hover{
+        text-decoration: none;
+        border: 3px solid rgb(0, 0, 0);
+    padding:  15px 20px;
+    border-radius: 5px;
+    color: rgb(255, 254, 254);
+    transition: 0.5s;
+    background-color: green;
+    }
+
+
+    /* START added-evaluation.html */
+
+    .select-summativ-div{
+        display: inline-block;
+        border: 1px solid black;
+        border-radius: 5px;
+    }
+    .select-summativ{
+        font-size: 20px;
+        font-weight: 500;
+    }
+    #qiymetlendirme{
+        padding: 7px;
+        background-color: transparent;
+        width: 100px;
+        border: none;
+        border-bottom: #212529 2px solid;
+        color: #212529;
+    }
+    #qiymetlendirme>option{
+        background-color: #212529;
+        color: white;
+    }
+
+    input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+.input-color{
+    background-color: transparent;
+    border: none;
+    border-bottom: 2px solid black;
+    text-align: center;
+}
+    /* END added-evaluation.html */
+
+
+
+
+    /* Start teacher-continuity.html */
+
+.date-select{
+    color-scheme: dark;
+    background-color: #212529;
+    padding: 7px;
+    border: none;
+    border-radius: 5px;
+    border-bottom: 2px #212529 solid;
+   
+}
+
+#Lesson-num{
+    background-color: transparent;
+    border: none;
+    padding: 7px;
+    border-bottom: 2px #212529 solid;
+    color: black;
+    font-size: 18px;
+}
+#Lesson-num>option{
+    background-color: #212529;
+    color: white;
+}
+
+.container-radio {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.radio_container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: transparent;
+    width: 150px;
+    height: 30px;
+    border-radius: 9999px;
+    box-shadow: inset 0.5px 0.5px 2px 0 rgba(0, 0, 0, 0.5);
+   
+}
+
+input[type="radio"] {
+    appearance: none;
+    display: none;
+}
+
+.radio_container>label {
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: inherit;
+    width: 75px;
+    height: 35px;
+    text-align: center;
+    border-radius: 9999px;
+    overflow: hidden;
+    transition: linear 0.3s;
+    color: #6e6e6edd;
+    cursor: pointer;
+}
+
+input[type="radio"]:checked + .two {
+    background-color: #ff1e1e;
+    color: #f1f3f5;
+    font-weight: 900;
+    transition: 0.3s;
+}
+input[type="radio"]:checked + .one {
+    background-color: green;
+    color: #f1f3f5;
+    font-weight: 900;
+    transition: 0.3s;
+}
+
+ /* END teacher-continuity.html */
+
+
+ .field-container {
+    position: relative;
+    border: 1px solid #9c9c9c;
+    height: 50px;
+    width: 320px;
+    padding-left: 12px;
+  }
+  
+  .field-container>.field-placeholder {
+    position: absolute;
+    top: 50%;
+    transform: translate(5px, -50%);
+    pointer-events: none;
+    transition: all 0.14s ease-in-out;
+    font-size: 18px;
+    color: #5a5a5a;
+  }
+  
+  .field-container>input[type=text].field-input {
+      background-color: transparent;
+    color: #000;
+    border: none;
+    padding: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    bottom: 0px;
+  }
+  .field-container>input[type=text].field-input:focus {
+    outline: none;
+  }
+  .field-container>input[type=text].field-input.c-fix, input[type=text].field-input:focus, input[type=text].field-input:not(:placeholder-shown) {
+    border-color: transparent;
+  }
+  .field-container>input[type=text].field-input.c-fix ~ label, input[type=text].field-input:focus ~ label, input[type=text].field-input:not(:placeholder-shown) ~ label {
+    color: #646669;
+    font-size: 11px;
+    top: calc(30% - 0.5rem);
+    transform: translate(5px, 0%);
+  }
+  .field-container>input[type=text].field-input::-webkit-input-placeholder {
+    color: transparent;
+  }
+  .field-container>input[type=text].field-input::-moz-placeholder {
+    color: transparent;
+  }
+  .field-container>input[type=text].field-input:-ms-input-placeholder {
+    color: transparent;
+  }
+
+.file-upload{
+    background-color: #212529;
+    color: white;
+    border-radius: 5px;
+    border: none;
+    border: rgb(186, 186, 240) 3px solid;
+    width: 320px;
+}
+::-webkit-file-upload-button {
+    background: #212529;
+    color: white;
+    padding: 15px;
+    border: none;
+    border: rgb(186, 186, 240) 3px solid;
+    border-radius: 5px;
+  }
+
+  .swal-button{
+      background-color: rgb(139, 139, 204) !important;
+  }
+
+/*START RESPONSIVE SCREEN */
+
+    @media only screen and (max-width:1200px){
+        .card-school{
+            width: 18rem;
+        }
+        .max-screen-size{
+            width: 95%;
+        }
+    }
+    
+
+
+@media only screen and (max-width: 991.5px) {
+    .half-t{
+    border-right: none;
+    border-bottom: solid 0.5px rgb(172, 172, 172) ;
+    height: auto;
+    }
+    .copy-right{
+        display: none;
+    }
+    .padding-w{
+        padding-top: 20px;
+        padding-bottom:20px ;
+    }
+    .display-media{
+        display: block;
+    }
+    .card-school{
+        width: 20rem;
+    }
+    .modal-img>img{
+        width: 10rem;
+        height: 10rem;
+    }
+    .modal-body>.container>.row{
+        
+        flex-direction: column-reverse;
+    }
+  }
+
+
+
+  @media only screen and (max-width: 350px) {
+
+    .card-school{
+        width: 15rem;
+    }
+
+    .modal-img>img{
+        width: 6rem;
+        height: 6rem;
+    }
+    .modal-body>.container>.row{
+        
+        flex-direction: column-reverse;
+    }
+    .about{
+        font-size: 16px;
+    }
+    .about>span{
+        font-size: 14px;
+
+    }
+    .brand{
+        display: none;
+    }
+    #Logout>a{
+       
+        padding: 4px 7px ;
+        text-decoration: none;
+        margin-top: 5px 0px;
+        font-weight: 500;
+        font-size: 14px;
+      
+      
+    }
+    .languages>a{
+            font-size: 14px !important;
+            transition: 1s;
+    }
+    .languages>a>img{
+        width: 12px;
+        transition: 1s;
+    }
+
+    .lesson-schedule>thead>tr>th{
+        font-size: 16px;
+    }
+    .lesson-schedule>tbody>tr>td{
+        font-size: 14px;
+        font-weight: 300;
+    }
+    
+    .select-summativ{
+        font-size: 16px;
+        font-weight: 500;
+    }
+    #qiymetlendirme{
+        padding: 5px;
+        width: 80px;
+        transition: 0.5s;
+    }
+
+    .file-upload{
+       
+        width: 100%;
+    }
+    .field-container {
+       
+        width: 100%;
+      
+      }
+  }
+/*END RESPONSIVE SCREEN */
+

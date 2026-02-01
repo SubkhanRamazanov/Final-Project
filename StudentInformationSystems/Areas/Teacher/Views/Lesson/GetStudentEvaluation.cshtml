@@ -1,0 +1,70 @@
+﻿@model IEnumerable<Lesson>
+@{
+    ViewData["Title"] = "GetStudentEvaluation";
+    Layout = "~/Areas/Teacher/Views/Shared/_TeacherLayout.cshtml";
+}
+
+<h1>Get Student Evaluation</h1>
+
+
+
+
+<section class="mt-5 pt-5">
+    <div class="container mt-5 animate__animated animate__backInDown animate__delay-0.5s">
+        <h1>Class >> Evaluation</h1> 
+        <div class="row">
+            <div class="col-12">
+                <table class="table table-hover">
+                    <thead>
+                      <tr>
+                        <th scope="col">St's name</th>
+                       
+                               <th>Point</th>
+                        <th>Exam Name</th>
+                       
+                          
+                            
+                      </tr>
+                    </thead>
+                    <tbody>
+                         
+                             @foreach(var exam in Model){
+                               <tr> 
+                       
+                      
+                             <th scope="row">@exam.AppUser.FullName @exam.AppUser.Surname</th>
+                             <td>@exam.Point</td>
+                             @if (exam.LessonType.Name=="Exam")
+                            {
+                                <td>@exam.Name <span class="text-danger">( Exam )</span></td>
+                            }else{
+                                 <td>@exam.Name <span class="text-success">( Normal )</span></td>
+                            }
+                                
+                       
+                            
+                            </tr>   
+                             }
+                        
+                       
+                        
+                
+                    </tbody>
+                  </table>
+                
+            </div>
+            <div class="col-12 my-4">
+                <a asp-action=GetClases asp-controller="Home" class=" min-card">Back</a>
+                
+                 
+               
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+
+    <p class="text-center ">@@Code Acedmy Final Project</p>
+

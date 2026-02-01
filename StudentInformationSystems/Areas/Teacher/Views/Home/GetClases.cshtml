@@ -1,0 +1,45 @@
+﻿@model List<AppUser>
+@{
+    ViewData["Title"] = "GetClases";
+    Layout = "~/Areas/Teacher/Views/Shared/_TeacherLayout.cshtml";
+}
+
+<section class="mt-5 pt-5">
+   
+    <div class="container pt-5">
+         <h2 class="text-center animate__animated animate__backInDown animate__delay-0.5s " > <span style="border-bottom:solid black 3px;">Classes where classes are held (count:@Model.First().UserClasses.Count())</span></h2>
+        <div class="row">
+            @foreach (var i in Model)
+            {
+               @foreach (var c in i.UserClasses)
+            {
+          
+                 <div class="col-12">
+                <div class="subject-card mt-3 d-flex justify-content-center align-items-center flex-column animate__animated animate__backInDown animate__delay-0.5s">
+                    <h2 class="py-3">@c.Class.Name </h2>
+                    <div class="col-12 text-center">
+                        <a  class="btn btn-dark w-100" asp-action="Index" asp-controller="PDF" asp-route-classId="@c.ClassId" >Didactic materials</a>
+                    </div>                     
+                      <div class="d-flex w-100">
+                        <a asp-action="GetStudentEvaluation" asp-controller="Lesson" asp-route-classId="@c.ClassId" class="btn btn-dark w-50 mt-2 mx-1 ">Exams</a>
+                         <a asp-action="AddLesson" asp-controller="Lesson" asp-route-classId="@c.ClassId" class="btn btn-dark w-50 mt-2  ">Add Lesson</a>
+                       
+                      </div>    
+
+                </div>
+            </div>
+           
+            }
+            }
+             
+            <div class="col-12 my-4">
+               
+                <a asp-action=Index class=" min-card">Go to cabinet</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <p class="text-center mt-5">@@Code Acedmy Final Project</p>
+

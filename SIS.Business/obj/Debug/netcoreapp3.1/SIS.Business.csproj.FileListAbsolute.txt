@@ -1,0 +1,36 @@
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.deps.json
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.dll
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.pdb
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Core.dll
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Data.dll
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Data.pdb
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Core.pdb
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.AssemblyInfo.cs
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.csproj.CopyComplete
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.dll
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.pdb
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.runtimeconfig.json
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.runtimeconfig.dev.json
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.genruntimeconfig.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.deps.json
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.runtimeconfig.json
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.runtimeconfig.dev.json
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.dll
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Business.pdb
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Core.dll
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Data.dll
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Data.pdb
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\bin\Debug\netcoreapp3.1\SIS.Core.pdb
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.AssemblyInfo.cs
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.csproj.CopyComplete
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.dll
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.pdb
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Business\obj\Debug\netcoreapp3.1\SIS.Business.genruntimeconfig.cache

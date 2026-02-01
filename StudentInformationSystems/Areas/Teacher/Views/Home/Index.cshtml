@@ -1,0 +1,144 @@
+﻿@model IEnumerable<AppUser>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Areas/Teacher/Views/Shared/_TeacherLayout.cshtml";
+}
+
+    <section id="Cards">
+        <div class="container pt-3">
+           
+            <div class="row">
+                <div class="col-lg-12 col-md-6 col-sm-12  d-flex justify-content-center align-items-center flex-column">
+                    <a href=""
+                        class="card-school animate__animated animate__backInDown animate__delay-0.5s max-screen-size d-flex justify-content-center align-items-center flex-column py-3 mb-3 "
+                        data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                             @foreach (var item in Model)
+                           {
+                        <div class="s-img pt-3">
+                            <img  src="~/assets/img/Students/@item.ImageUrl" alt="">
+                        </div>
+                        <div class="py-3">
+                       
+                                <h5 class=" ">@item.FullName @item.Surname</h5>
+                            
+                            
+                               <p class="text-center">@item.UserSubjects.First().Subject.Name </p>
+                           
+                            
+                          
+                            <p class="text-center go-link"> More <span>>></span></p>
+                        </div>
+                         }
+                    </a>
+                </div>
+                
+                           
+                <div class="col-lg-6 col-md-6 col-sm-12  d-flex justify-content-center align-items-center flex-column">
+                    <a asp-action=GetClases class="card-school animate__animated animate__backInDown animate__delay-0.5s d-flex justify-content-center align-items-center flex-column py-3 mb-3"
+                       >
+                        <div class="s-img pt-3 d-flex justify-content-center align-items-center flex-column">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div class="py-3">
+                            <h5>Clases</h5>
+                            <p class="text-center go-link">All <span>>></span> </p>
+                        </div>
+                    </a>
+                </div>
+               
+                <div class="col-lg-6 col-md-6 col-sm-12 d-flex justify-content-center align-items-center flex-column">
+                    <a href=""  data-bs-toggle="modal" data-bs-target="#staticBackdrop2"
+                        class="card-school animate__animated animate__backInDown animate__delay-0.5s d-flex justify-content-center align-items-center flex-column py-3 mb-3">
+                        <div class="s-img pt-3 d-flex justify-content-center align-items-center flex-column">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <div class="py-3">
+                            <h5>Settings</h5>
+                            <p class="text-center go-link">Profil <span>>></span> </p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <p class="text-center">@@Code Acedmy Final Project</p>
+
+    <!-- Button trigger modal -->
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl animate__animated animate__backInDown animate__delay-0.1s">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="staticBackdropLabel">Profil About</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container">
+                        @foreach(var user in Model)
+                    {
+                          <div class="row ">
+                            <div class="col-lg-7 ">
+                                <p class="about">Name: <span>@user.FullName</span></p>
+                                <p class="about">Surname: <span>@user.Surname</span></p>
+                                <p class="about">Father's name: <span>@user.FatherName</span></p>
+                                <p class="about">Subject: <span>@user.UserSubjects.First().Subject.Name</span></p>
+                                <p class="about">Gmail: <span>@user.Email</span></p>
+                                <p class="about">Nickname: <span>@user.UserName</span></p>
+                                @if (@user.IsStaus == true)
+                                {
+                                    <p class="about">Status: <span class="active">Active</span></p>
+                                }
+                                else{
+                                     <p class="about">Status: <span class="text-danger">Deactive</span></p>
+                                    
+                                    }
+
+                               
+                            </div>
+                            <div class="col-lg-3 col-md-6">
+                                <div class="modal-img d-flex justify-content-center">
+                                    <img  src="~/assets/img/Students/@user.ImageUrl" alt="">
+                                </div>
+
+                            </div>
+                        </div>
+                    }
+                  
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-modal" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="staticBackdrop2" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl animate__animated animate__backInDown animate__delay-0.1s">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="staticBackdropLabel">Settings Profil</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container">
+                    <div class="row ">
+                        <div class="col-lg-12 ">
+                            <a asp-action=ChangePassword asp-controller=Account asp-area=null class="btn btn-dark w-100 pt-3    ">
+                                <p class="about "> 1.Change Password <i class="fa-solid fa-gear"></i></p>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn-modal" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+

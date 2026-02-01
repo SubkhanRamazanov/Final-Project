@@ -1,0 +1,42 @@
+﻿@model ClassVM
+@{
+    ViewData["Title"] = "Create";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+
+
+<div class="container">
+    <div class="row">
+        <div class="card w-50 h-75">
+            <div class="card-header">
+                <strong>Create Class</strong>
+            </div>
+            <div class="card-body card-block">
+                <form method="post" class="">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                    <div class="form-group">
+                        <label for="nf-name" class=" form-control-label">Class char</label>
+                        <input asp-for="ClassLetter" type="text" maxlength="1"  placeholder="Enter Class char ..." class="form-control  " required autocomplete="off">
+                        <span class="text-danger" asp-validation-for="ClassLetter"></span>
+                    </div>
+                      <div class="form-group">
+                        <label for="nf-name" class=" form-control-label">Class number</label>
+                        <input asp-for="ClassNumber" type="number" maxlength="2" min="1" max="11" placeholder="Enter Class number ..." class="form-control  " required autocomplete="off">
+                        <span class="text-danger" asp-validation-for="ClassNumber"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary m-2 p-2" style="border-radius:15px;">
+                        <i class="fa fa-dot-circle-o"></i> Create
+                    </button>
+                    <a asp-action="Index" class="btn btn-danger m-2 p-2" style="border-radius:15px;">
+                        <i class="fa fa-ban"></i> Cancel
+                    </a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+@section Scripts{
+    <partial name="_ValidationScriptsPartial" />}
+

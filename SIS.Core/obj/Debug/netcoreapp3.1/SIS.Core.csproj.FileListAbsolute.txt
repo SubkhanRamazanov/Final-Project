@@ -1,0 +1,26 @@
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.deps.json
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.dll
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.pdb
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.AssemblyInfo.cs
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.dll
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.pdb
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.runtimeconfig.json
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.runtimeconfig.dev.json
+C:\Users\User\Desktop\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.genruntimeconfig.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.deps.json
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.runtimeconfig.json
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.runtimeconfig.dev.json
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.dll
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\bin\Debug\netcoreapp3.1\SIS.Core.pdb
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.AssemblyInfo.cs
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.dll
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.pdb
+C:\Users\User\Desktop\Code Academy\etc\StudentInformationSystems\SIS.Core\obj\Debug\netcoreapp3.1\SIS.Core.genruntimeconfig.cache

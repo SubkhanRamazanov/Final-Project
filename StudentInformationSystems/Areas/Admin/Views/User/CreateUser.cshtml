@@ -1,0 +1,66 @@
+﻿@model CreateUserVM
+@{
+    ViewData["Title"] = "CreateUser";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h1 class="text-dark text-center">Create New User</h1>
+
+
+        <div class="container  ">
+            <div class="login-content" >
+               
+                <div class="login-form">
+                    <form method="post" enctype="multipart/form-data">
+                        <div class="form-group">
+                             <label class="text-dark     d-block">Role</label>
+                              <select asp-for=Role class="btn btn-dark" required>
+                               <option value="" data-isdefault="true" hidden="">Select user role:</option>
+                                <option value="Admin" >Admin</option>
+                                <option value="Teacher" >Teacher</option>
+                                <option value="Student" >Student</option>
+                              </select>
+                        </div>
+                        <div class="form-group">
+
+                            <label class="text-dark text-center">Name</label>
+                            <input asp-for="Name" class="form-control w-50" autocomplete="off" placeholder=" Name">
+                            <span asp-validation-for="Name" class="text-danger"> </span>
+                        </div>
+                         <div class="form-group">
+                            <label class="text-dark text-center">Surname</label>
+                            <input asp-for="Surename" class="form-control w-50" autocomplete="off" placeholder="Surname">
+                            <span asp-validation-for="Surename" class="text-danger"> </span>
+                        </div>
+                        <div class="form-group">
+                            <label class="text-dark text-center">Unique Name</label>
+                            <input asp-for="Username" class="form-control w-50" autocomplete="off" placeholder="User Name">
+                            <span asp-validation-for="Username" class="text-danger"> </span>
+                        </div>
+                         <div class="form-group">
+                            <label class="text-dark text-center">Father's Name</label>
+                            <input asp-for="Fathername" class="form-control w-50" autocomplete="off" placeholder="Father's Name">
+                            <span asp-validation-for="Fathername" class="text-danger"> </span>
+                        </div>
+                        <div class="form-group">
+                            <label class="text-dark text-center">Email address</label>
+                            <input asp-for="Email" class="form-control w-50 " autocomplete="off" placeholder="Email">
+                            <span asp-validation-for="Email" class="text-danger"> </span>
+                        </div>
+                       
+                       <div class="form-group">
+                             <label class="text-dark text-center" for="nf-name" asp-for="Photo" class=" form-control-label">Select Images</label>
+                             <input asp-for="Photo"   class="form-control w-25 btn btn-dark " autocomplete="off" accept="image/*">
+                             <span class="text-danger" asp-validation-for="Photo"></span>
+                       </div>
+                        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                        <button type="submit" class="btn btn-primary btn-flat px-4 py-3 mr-3"> <b>Create</b></button>
+                        <a asp-action=Index class="btn btn-danger btn-flat  px-4 py-3" ><b>Cancel</b></a>
+                       
+                    </form>
+                </div>
+            </div>
+        </div>
+   
+    @section Scripts{
+    <partial name="_ValidationScriptsPartial" />}

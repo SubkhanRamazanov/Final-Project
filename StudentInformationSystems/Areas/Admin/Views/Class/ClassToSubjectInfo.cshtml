@@ -1,0 +1,31 @@
+﻿@model IEnumerable<AppUser>
+@{
+    ViewData["Title"] = "ClassToSubjectInfo";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<h3 class="text-center mt-4">This Class Subject Teacher:</h3>
+<div class="d-flex justify-content-center" >
+
+    @foreach (var item in Model)
+{
+    
+    <div class="col-3">
+       <div class="card my-3" >
+  <img src="~/assets/img/Students/@item.ImageUrl" class="card-img-top" style="height:10rem; " alt="...">
+  <div class="card-body">
+    <h5 class="card-title">@item.FullName @item.Surname</h5>
+    <p class="card-text"> Email:  @item.Email </p>
+     <p class="card-text"> Unique Name:  @item.UserName </p>
+    <a asp-action=GetUserInfo  asp-controller=User  asp-route-userId=@item.Id class="btn btn-primary w-100 text-light" style="font-size:20px ">Info</a>
+  </div>
+</div>
+</div>
+
+}
+
+</div>
+<div class="d-flex justify-content-center">
+ <a  class="btn btn-danger w-25 text-light my-3" asp-action=Detail asp-route-id=@ViewBag.classId style="font-size:20px ">Back</a>
+</div>
+

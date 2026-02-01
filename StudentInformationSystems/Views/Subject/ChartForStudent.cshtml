@@ -1,0 +1,54 @@
+﻿@model IEnumerable<ChartStudentStatistics>
+@{
+    ViewData["Title"] = "ChartForStudent";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    int count = 1;
+}
+
+<div class="container">
+<section class="my-5 py-5">
+
+                            <div class="table-responsive mt-5">
+                               
+                                <table class="table table-bordered " id="dataTable" width="100%" cellspacing="0">
+                                    <thead>
+                                        <tr>
+                                            <th style="vertical-align: middle; text-align: center;">№</th>
+                                            <th style="vertical-align: middle; text-align: center;">Subject</th>
+                                            <th class="text-center">Final Result (now)</th>
+                                           
+                                        </tr>
+                                    </thead>
+                                    
+                                    <tbody>
+                                        @foreach (var i in Model)
+                                        {
+                                           
+                                            
+                                         
+                                                     <tr>
+                                                     <td style="vertical-align: middle; text-align: center;" >@count</td>
+                                                      <td style="vertical-align: middle; text-align: center;"> @i.Subname</td>
+                                                 <td style="vertical-align: middle; text-align: center;"> @i.Fresult</td>
+                                
+                             
+                                           
+                            </tr>
+                            count +=1;
+                             }
+                       
+                                       
+
+
+                                    </tbody>
+                                </table>
+                            </div>
+   
+</section>
+
+ <div class="col-12 my-4">
+                <a asp-action=Index asp-controller=Account class=" min-card">Go to cabinet</a>
+            </div>
+
+    <p class="text-center position-absolute " style="bottom:0;left:40%;">@@Code Acedmy Final Project</p>
+</div>

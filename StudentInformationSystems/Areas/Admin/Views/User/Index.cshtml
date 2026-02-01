@@ -1,0 +1,62 @@
+﻿
+@model IEnumerable<UserSearchInfoVM>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+    
+}
+
+
+        <div class="form-group d-flex justify-content-center align-items-center ">
+            <input type="text"  id="Data_Search"  class="px-2 py-3 w-75" placeholder="Search User For Unique Name....." autocomplete="off"  /><i class="fas fa-search fa-sm mx-2" style="color:black;font-size:25px;"></i>
+        </div>
+      
+  
+<div class="container d-flex justify-content-center">
+   
+    <div class="col-3">
+    <a asp-action=GettAllStudents class="btn btn-warning py-4 px-5">All Student</a>
+
+    </div>
+     <div class="col-3">
+    <a asp-action=GetAllTeacher class="btn btn-primary py-4 px-5">All Teacher</a>
+
+    </div>
+     <div class="col-3">
+    <a asp-action=GetAllAdmin class="btn btn-dark py-4 px-5">All Administrator</a>
+
+    </div>
+     <div class="col-3">
+    <a asp-action=CreateUser class="btn btn-success py-4 px-5">Create New User</a>
+
+    </div>
+</div>
+<div class="container">
+     <div id="data-div" class="row search-user mt-3 " >
+            @await Html.PartialAsync("_SearchUsersPartial",Model)
+        </div>
+
+</div>
+     
+
+
+@section Scripts{
+   
+
+<script>
+   
+   $(function(){
+       $("#Data_Search").keyup(function(e){
+           e.preventDefault();
+      var text=$(this).val();
+      fetch('https://localhost:44335/Admin/User/GetUsers?uniqueName='+text).then(response=>response.text()).then(data=> {
+           var path=document.querySelector("#data-div");
+           path.innerHTML=data;
+           console.log(data);
+      })
+      console.log(text);
+       })
+   })
+
+</script>
+}

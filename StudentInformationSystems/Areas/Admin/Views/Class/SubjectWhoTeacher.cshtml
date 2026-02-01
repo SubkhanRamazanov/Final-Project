@@ -1,0 +1,28 @@
+﻿@model IEnumerable<AppUser>
+@{
+    ViewData["Title"] = "SubjectWhoTeacher";
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container">
+
+
+
+    <h3 class="text-black text-center">Choose a teacher who will teach this subject in this class</h3>
+ 
+    <h5 class="text-black py-3 ">Teachers:</h5>
+<form asp-area="Admin" asp-controller="Class" asp-action="SubjectWhoTeacher"  method="post" >
+    <ul style="list-style-type:none" class="d-flex justify-content-center">
+    @foreach (var teacher in Model)
+   {
+       <li  class="text-black px-5" style="font-size:18px">  <input type="radio" name="TeacherId" value="@teacher.Id" > @teacher.FullName @teacher.Surname  </li>
+   }
+   <input  value=" @ViewBag.classId" type="hidden" name="classId"/>
+</ul>
+<div class="pt-5">
+<button class="btn btn-success mr-2" type="submit"> Save </button>
+<a class="btn btn-danger " asp-action="Index"> Cancel</a>
+</div>
+        </form>
+   
+  </div>

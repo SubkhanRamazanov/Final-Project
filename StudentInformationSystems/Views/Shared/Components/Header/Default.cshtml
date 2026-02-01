@@ -1,0 +1,38 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = null;
+}
+ <header class="Navbar fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container-fluid">
+        
+                    <div class="Logo">
+                        <div class="logo-circile">
+                            <img id="Logo-img" src="~/assets/img/logo.png" alt="">
+                        </div>
+                    </div>
+                    <a class=" brand px-2">E-School</a>
+                    
+                <ul class="navbar-nav ms-auto">
+                    <li id="Languages"
+                        class="language mt-2 d-flex justify-content-center align-items-center flex-column ">
+                        <p id="Language-choose" class="languages">
+                            <a  id="aze" style="cursor:pointer">az <img src="~/assets/img/flag/azerbaijan (1).png" alt=""></a> |
+                            <a href="#">en <img src="~/assets/img/flag/united-kingdom.png" alt=""></a> |
+                            <a href="#" id="rus">ru  <img src="~/assets/img/flag/russia.png" alt=""> </a>
+
+                        </p>
+                        <p id="Logout" class="d-flex justify-content-center align-items-center flex-column">
+                            <a asp-area=null asp-controller=Account asp-action=Logout > Log out <i class="fa-solid fa-right-from-bracket"></i></a>
+                        </p>
+                    </li>
+
+
+
+                </ul>
+
+            </div>
+        </nav>
+    </header>
